@@ -25,15 +25,15 @@
 </ul>
 
 <h2>How it is used</h2>
-<p>The data is shown to the owner on a page served only to their own computer (127.0.0.1). It is used for nothing else. The only change the app makes in Google is marking a Gmail message read, or unread again, when the owner presses the button for that.</p>
+<p>The data is shown to the owner on a page served only to their own computer (127.0.0.1). It is used for nothing else. The app makes two kinds of change in Google: it marks a Gmail message read, or unread again, when the owner presses the button for that; and it keeps a Google calendar of its own for each school whose newsletters the owner gets, holding the events (with their details) listed in those schools' newsletters in the owner's Gmail. It creates those calendars itself and writes to no other calendar; the owner can hide or delete them in Google Calendar at any time.</p>
 <h2>Pictures in emails</h2>
 <p>Pictures that an email links to on the internet (including tracking pixels) are blocked by default. Only when the owner presses <strong>Load images</strong> on a single open email does the owner's browser fetch that email's pictures from the addresses the sender put in it, as any mail app does. The sender can then tell that the email was opened. Nothing else about the owner or their mail is sent, and each email starts blocked again.</p>
 
 <h2>Storage</h2>
-<p>Mail and calendar data are held only briefly in the app's memory to draw the page; they are not written to disk. The sign-in token is kept in the macOS Keychain on the owner's Mac.</p>
+<p>Mail and calendar data are held only briefly in the app's memory to draw the page; they are not written to disk. The school events described above are stored only in the owner's own Google Calendar. The sign-in token is kept in the macOS Keychain on the owner's Mac.</p>
 
 <h2>Sharing</h2>
-<p>No Google data is sold, shared, transferred to any other person or service, or used for advertising or to train AI models. There are no servers, analytics or third parties involved: the app talks only to Google's own APIs. The one exception is Load images, described above, which fetches an email's pictures from its sender's servers only when the owner asks for that email.</p>
+<p>No Google data is sold, shared, transferred to any other person or service, or used for advertising or to train AI models. There are no servers, analytics or third parties involved: the app talks only to Google's own APIs. The exceptions are Load images, described above, which fetches an email's pictures from its sender's servers only when the owner asks for that email; and a school newsletter that arrives as a link to a newsletter web page (Smore), which the app opens to read its events, just as clicking the link would. Only the page's address is sent.</p>
 
 <h2>Google API Services User Data Policy</h2>
 <p>Proton Dashboard's use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
